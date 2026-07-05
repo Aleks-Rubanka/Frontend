@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true">
+  <path
+    d="M18.4 3.5h-4.8l-.8 3.2a10.3 10.3 0 0 0-2.1.9L7.8 5.9 4.4 9.3l1.7 2.9c-.4.7-.7 1.4-.9 2.2L2 15.1v4.8l3.2.8c.2.8.5 1.5.9 2.2l-1.7 2.9 3.4 3.4 2.9-1.7c.7.4 1.4.7 2.1.9l.8 3.2h4.8l.8-3.2c.8-.2 1.5-.5 2.2-.9l2.9 1.7 3.4-3.4-1.7-2.9c.4-.7.7-1.4.9-2.2l3.2-.8v-4.8l-3.2-.8c-.2-.8-.5-1.5-.9-2.2l1.7-2.9-3.4-3.4-2.9 1.7c-.7-.4-1.4-.7-2.2-.9l-.8-3.1Z"
+    fill="none"
+    stroke="#20242a"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="1.75"
+  />
+  <circle
+    cx="16"
+    cy="17.5"
+    r="6.2"
+    fill="none"
+    stroke="#20242a"
+    stroke-width="1.55"
+  />
+  <circle
+    cx="16"
+    cy="17.5"
+    r="2.35"
+    fill="rgba(32, 36, 42, 0.08)"
+    stroke="#20242a"
+    stroke-width="1.45"
+  />
+  <path
+    d="M16 7.6v2.2M16 25.2v2.2M6.1 17.5h2.2M23.7 17.5h2.2M9 10.5l1.5 1.5M21.5 23l1.5 1.5M23 10.5 21.5 12M10.5 23 9 24.5"
+    fill="none"
+    opacity="0.78"
+    stroke="#20242a"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="1.35"
+  />
+</svg>

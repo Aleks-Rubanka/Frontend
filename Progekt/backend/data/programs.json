@@ -1,0 +1,23 @@
+[
+  {
+    "id": "notes",
+    "title": "Нотатки",
+    "description": "Швидкі записи, ідеї та важлива інформація.",
+    "accent": "#21a66b",
+    "shortName": "Но"
+  },
+  {
+    "id": "files",
+    "title": "Файли",
+    "description": "Матеріали, вкладення та робочі файли.",
+    "accent": "#22a6b3",
+    "shortName": "Фа"
+  },
+  {
+    "id": "calendar",
+    "title": "Календар",
+    "description": "Дії, прив'язані до дат і збережених об'єктів.",
+    "accent": "#d9a300",
+    "shortName": "Ка"
+  }
+]

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ordely</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" aria-label="Головний екран Ordely">
+      <header class="top-bar">
+        <button
+          class="settings-button tooltip"
+          type="button"
+          aria-label="Налаштування"
+          data-tooltip="Налаштування"
+        >
+          <img
+            class="settings-icon"
+            src="./assets/settings-gear.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </button>
+
+        <h1 class="app-title">Ordely</h1>
+      </header>
+
+      <section class="content" aria-label="Панель Ordely">
+        <section class="today-card" aria-labelledby="todayTitle">
+          <div class="today-icon" aria-hidden="true">
+            <img src="./assets/today-calendar.svg" alt="" />
+          </div>
+
+          <h2 id="todayTitle">Сьогодні</h2>
+          <p class="today-date" id="todayDate">25 червня 2026</p>
+          <p class="today-time" id="todayTime">15:39</p>
+          <p class="today-status">
+            <span aria-hidden="true">✓</span>
+            Все спокійно
+          </p>
+        </section>
+
+        <section class="programs-board" aria-labelledby="programsBoardTitle">
+          <h2 class="visually-hidden" id="programsBoardTitle">
+            Борда програм
+          </h2>
+          <div id="programsBoard"></div>
+        </section>
+      </section>
+
+      <button
+        class="add-program-button tooltip"
+        type="button"
+        aria-label="Додати програму"
+        data-tooltip="Додати програму"
+      >
+        +
+      </button>
+
+      <section
+        class="modal-backdrop"
+        id="programModal"
+        aria-labelledby="programModalTitle"
+        aria-modal="true"
+        role="dialog"
+        hidden
+      >
+        <div class="program-modal">
+          <header class="modal-header">
+            <div>
+              <p class="modal-eyebrow">Нова програма</p>
+              <h2 id="programModalTitle">Що додати на головний екран?</h2>
+            </div>
+          </header>
+
+          <div class="program-options" id="programOptions"></div>
+
+          <footer class="modal-actions">
+            <button class="modal-button ghost" id="cancelProgramButton" type="button">
+              Відмінити
+            </button>
+            <button class="modal-button primary" id="confirmProgramButton" type="button" disabled>
+              Додати
+            </button>
+          </footer>
+        </div>
+      </section>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
